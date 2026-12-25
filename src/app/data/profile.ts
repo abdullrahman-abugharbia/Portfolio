@@ -7,7 +7,7 @@ export const PROFILE = {
   email: 'abdullrahman.abugharbia@gmail.com',
   phone: '+962 78 646 2453',
   phoneHref: 'tel:+962786462453',
-  linkedin: 'https://www.linkedin.com/in/abdullrahman-abugharbia-2a777235a',
+  linkedin: 'https://www.linkedin.com/in/abdullrahman-abugharbia',
   github: 'https://github.com/abdullrahman-abugharbia',
   cv: 'Abdullrahman_Abugharbia_CV.pdf',
 } as const;
